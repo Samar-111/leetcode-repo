@@ -1,37 +1,28 @@
 class Solution {
-    public:
-    long long int solve(vector<int>& nums){
+    private:
+    int circular(int start,int end,vector<int>&nums){
+        vector<int>dp(nums.size(),0);
+        dp[start]=nums[start];
+        for(int index=start+1;index<=end;index++){
+            int skip=dp[index-1];
+            int previous=0;
+
+            if(index-2>=start){
+                previous=dp[index-2];
+            }
+            int take=nums[index]+previous;
+            dp[index]=max(skip,take);
+        }
+        return dp[end];
+    }
+public:
+    int rob(vector<int>& nums) {
         int n=nums.size();
         if(n==1){
             return nums[0];
         }
-            long long int prev=nums[0];
-            long long int prev2=0;
-            for(int i=1;i<n;i++){
-                long long int pick=nums[i];
-                if(i>1)
-                pick+=prev2;
-                long long notpick=prev;
-                long long int curr_i=max(pick,notpick);
-                prev2=prev;
-                prev=curr_i;
-            }
-            return prev;
-        }
-    
-public:
-    int rob(vector<int>& nums) {
-        int n=nums.size();
-        if(n==0) return 0;
-        if(n==1) return nums[0];
-        vector<int>arr1,arr2;
-        for(int i=0;i<n;i++){
-            if(i!=0) arr1.push_back(nums[i]);
-            if(i!=n-1) arr2.push_back(nums[i]);
-        }
-        long long int ans1=solve(arr1);
-        long long int ans2 = solve(arr2);
-        return max(ans1,ans2);
-        
+        int excludelast=circular(0,n-2,nums);
+        int excludefirst=circular(1,n-1,nums);
+        return max(excludelast,excludefirst);
     }
 };
