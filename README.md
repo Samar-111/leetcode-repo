@@ -218,6 +218,7 @@ Happy Coding! 🚀
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Samar-111/leetcode-repo/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Samar-111/leetcode-repo/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Samar-111/leetcode-repo/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [3983-subsequence-after-one-replacement](https://github.com/Samar-111/leetcode-repo/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -391,6 +392,7 @@ Happy Coding! 🚀
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Samar-111/leetcode-repo/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/Samar-111/leetcode-repo/tree/master/1903-largest-odd-number-in-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Samar-111/leetcode-repo/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3983-subsequence-after-one-replacement](https://github.com/Samar-111/leetcode-repo/tree/master/3983-subsequence-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
