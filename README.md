@@ -368,6 +368,7 @@ Happy Coding! 🚀
 | [0008-string-to-integer-atoi](https://github.com/Samar-111/leetcode-repo/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/Samar-111/leetcode-repo/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Samar-111/leetcode-repo/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/Samar-111/leetcode-repo/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Samar-111/leetcode-repo/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/Samar-111/leetcode-repo/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Samar-111/leetcode-repo/tree/master/0049-group-anagrams) |
@@ -451,6 +452,7 @@ Happy Coding! 🚀
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Samar-111/leetcode-repo/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Samar-111/leetcode-repo/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Samar-111/leetcode-repo/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Samar-111/leetcode-repo/tree/master/0144-binary-tree-preorder-traversal) |
@@ -600,6 +602,7 @@ Happy Coding! 🚀
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Samar-111/leetcode-repo/tree/master/0020-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Samar-111/leetcode-repo/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Samar-111/leetcode-repo/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Samar-111/leetcode-repo/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
